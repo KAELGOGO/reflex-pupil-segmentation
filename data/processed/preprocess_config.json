@@ -1,0 +1,44 @@
+{
+  "dataset": "Mazziotti et al., Human and Mouse Eyes for Pupil Semantic Segmentation, Zenodo, doi:10.5281/zenodo.4488164, CC BY 4.0 (human subset, exp == 'h')",
+  "img_size": 128,
+  "input": "grayscale uint8 eye crop -> resize to img_size -> x / 255 -> (x - mean) / std, shape (1, 1, H, W)",
+  "mean": 0.45437,
+  "std": 0.127302,
+  "mask_rule": "annotation png, red channel > 127 -> 1 (pupil), else 0",
+  "output": "1 logit per pixel; sigmoid > 0.5 = pupil",
+  "crop_guideline": "square crop centred on the iris, side ~= 2.0 x iris diameter (range 1.6-2.2), then rd.preprocess_eye_crop(crop, 128)",
+  "label_policy": "mask non-empty -> pupil; empty mask in ts series -> closed (kept); empty mask in crop_* series -> dropped",
+  "split_subjects": {
+    "train": [
+      42,
+      43,
+      44,
+      48
+    ],
+    "val": [
+      49,
+      50
+    ],
+    "test": [
+      46,
+      51,
+      52,
+      53
+    ]
+  },
+  "frames": {
+    "test": {
+      "closed": 112,
+      "pupil": 509
+    },
+    "train": {
+      "closed": 228,
+      "pupil": 2620
+    },
+    "val": {
+      "closed": 125,
+      "pupil": 538
+    }
+  },
+  "dropped_frames": 153
+}

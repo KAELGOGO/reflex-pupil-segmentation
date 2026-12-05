@@ -1,0 +1,13 @@
+# Dataset files (CC BY 4.0, download from Zenodo instead of committing)
+data/raw/
+data/interim/
+data/processed/*.npz
+
+# Model files
+*.pt
+*.pth
+*.onnx
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/

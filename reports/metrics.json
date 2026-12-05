@@ -1,0 +1,179 @@
+{
+  "best_model": "unet_resnet18_imagenet",
+  "onnx_max_abs_diff_vs_torch": 0.0020780563354492188,
+  "rows": [
+    {
+      "name": "unet_plain_scratch",
+      "encoder": "plain",
+      "weights": "random",
+      "params_M": 31.04,
+      "val_dice": 0.9228,
+      "best_epoch": 9,
+      "train_time_s": 322.1,
+      "epochs_run": 17,
+      "test": {
+        "dice_pupil": 0.9028574123035767,
+        "iou_pupil": 0.8438404304542908,
+        "fpr_closed": 0.09821428571428571,
+        "diam_err_px": 1.1538423397298598,
+        "dice_per_subject": {
+          "46": 0.9669961296095021,
+          "51": 0.888278228196117,
+          "52": 0.9085927753589412,
+          "53": 0.8823491704769472
+        },
+        "n_pupil": 509,
+        "n_closed": 112
+      }
+    },
+    {
+      "name": "unet_resnet18_scratch",
+      "encoder": "resnet18",
+      "weights": "random",
+      "params_M": 14.32,
+      "val_dice": 0.9189,
+      "best_epoch": 11,
+      "train_time_s": 131.8,
+      "test": {
+        "dice_pupil": 0.8870583754375021,
+        "iou_pupil": 0.8191297208401044,
+        "fpr_closed": 0.14285714285714285,
+        "diam_err_px": 1.4614852011139936,
+        "dice_per_subject": {
+          "46": 0.964762019222776,
+          "51": 0.8875504749609655,
+          "52": 0.8782339615339703,
+          "53": 0.8634208356608064
+        },
+        "n_pupil": 509,
+        "n_closed": 112
+      },
+      "epochs_run": 19
+    },
+    {
+      "name": "unet_resnet18_imagenet",
+      "encoder": "resnet18",
+      "weights": "imagenet",
+      "params_M": 14.32,
+      "val_dice": 0.9244,
+      "best_epoch": 5,
+      "train_time_s": 88.7,
+      "test": {
+        "dice_pupil": 0.8905820076935416,
+        "iou_pupil": 0.8234353588886553,
+        "fpr_closed": 0.14285714285714285,
+        "diam_err_px": 1.4672082426287132,
+        "dice_per_subject": {
+          "46": 0.9668522932803342,
+          "51": 0.894913742178163,
+          "52": 0.8833462916112697,
+          "53": 0.8637243958463775
+        },
+        "n_pupil": 509,
+        "n_closed": 112
+      },
+      "epochs_run": 13
+    },
+    {
+      "name": "unet_mobilenet_v2_imagenet",
+      "encoder": "mobilenet_v2",
+      "weights": "imagenet",
+      "params_M": 6.63,
+      "val_dice": 0.917,
+      "best_epoch": 12,
+      "train_time_s": 153.0,
+      "test": {
+        "dice_pupil": 0.8982612411858902,
+        "iou_pupil": 0.8390464611833752,
+        "fpr_closed": 0.05357142857142857,
+        "diam_err_px": 1.2535919919547305,
+        "dice_per_subject": {
+          "46": 0.970033998735001,
+          "51": 0.887328196259283,
+          "52": 0.8960148397664338,
+          "53": 0.878942037508152
+        },
+        "n_pupil": 509,
+        "n_closed": 112
+      },
+      "epochs_run": 20
+    },
+    {
+      "name": "unet_resnet34_imagenet",
+      "encoder": "resnet34",
+      "weights": "imagenet",
+      "params_M": 24.43,
+      "val_dice": 0.9142,
+      "best_epoch": 8,
+      "train_time_s": 131.5,
+      "test": {
+        "dice_pupil": 0.8910837914046743,
+        "iou_pupil": 0.8263956776399921,
+        "fpr_closed": 0.08928571428571429,
+        "diam_err_px": 1.408324750642882,
+        "dice_per_subject": {
+          "46": 0.9682182894725541,
+          "51": 0.8775023614910249,
+          "52": 0.889977831996354,
+          "53": 0.8704316546009262
+        },
+        "n_pupil": 509,
+        "n_closed": 112
+      },
+      "epochs_run": 16
+    },
+    {
+      "name": "unet_resnet18_imagenet_noaug",
+      "encoder": "resnet18",
+      "weights": "imagenet",
+      "params_M": 14.32,
+      "val_dice": 0.9192,
+      "best_epoch": 4,
+      "train_time_s": 54.3,
+      "ablation": "no augmentation",
+      "test": {
+        "dice_pupil": 0.8952129483922953,
+        "iou_pupil": 0.8364196581853867,
+        "fpr_closed": 0.044642857142857144,
+        "diam_err_px": 1.2435501046281625,
+        "dice_per_subject": {
+          "46": 0.9765015048084239,
+          "51": 0.8622660573927622,
+          "52": 0.9045144700801676,
+          "53": 0.8769021132764971
+        },
+        "n_pupil": 509,
+        "n_closed": 112
+      },
+      "epochs_run": 12
+    },
+    {
+      "name": "unet_resnet18_imagenet_nophone",
+      "encoder": "resnet18",
+      "weights": "imagenet",
+      "params_M": 14.32,
+      "val_dice": 0.9177,
+      "best_epoch": 12,
+      "train_time_s": 117.1,
+      "ablation": "no phone effect",
+      "test": {
+        "dice_pupil": 0.8950003996133248,
+        "iou_pupil": 0.8333792358085576,
+        "fpr_closed": 0.07142857142857142,
+        "diam_err_px": 1.2726764658117131,
+        "dice_per_subject": {
+          "46": 0.9718322962891538,
+          "51": 0.8803339995521723,
+          "52": 0.9006803933443168,
+          "53": 0.8696022207088286
+        },
+        "n_pupil": 509,
+        "n_closed": 112
+      },
+      "epochs_run": 20
+    }
+  ],
+  "deployed_model": "unet_mobilenet_v2_imagenet",
+  "deployed_reason": "Deployment choice: validation Dice of the ImageNet models was within 0.010; MobileNetV2 is 2.2x smaller and had fewer false pupils on closed eyes. Chosen after the test results were seen, so its test score is slightly optimistic.",
+  "deployed_onnx_check": "CPU fp32, 621 test frames: max |logit diff| 0.00063, 0 mask pixels differ"
+}

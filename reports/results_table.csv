@@ -1,0 +1,8 @@
+model,encoder,weights,params_M,val_dice,test_dice,test_iou,fpr_closed,diam_err_px,best_epoch,epochs_run,train_time_s,sec_per_epoch
+unet_plain_scratch,plain,random,31.04,0.9228,0.9029,0.8438,0.0982,1.15,9,17,322.1,18.9
+unet_resnet18_scratch,resnet18,random,14.32,0.9189,0.8871,0.8191,0.1429,1.46,11,19,131.8,6.9
+unet_resnet18_imagenet,resnet18,imagenet,14.32,0.9244,0.8906,0.8234,0.1429,1.47,5,13,88.7,6.8
+unet_mobilenet_v2_imagenet,mobilenet_v2,imagenet,6.63,0.917,0.8983,0.839,0.0536,1.25,12,20,153.0,7.7
+unet_resnet34_imagenet,resnet34,imagenet,24.43,0.9142,0.8911,0.8264,0.0893,1.41,8,16,131.5,8.2
+unet_resnet18_imagenet_noaug,resnet18,imagenet,14.32,0.9192,0.8952,0.8364,0.0446,1.24,4,12,54.3,4.5
+unet_resnet18_imagenet_nophone,resnet18,imagenet,14.32,0.9177,0.895,0.8334,0.0714,1.27,12,20,117.1,5.9

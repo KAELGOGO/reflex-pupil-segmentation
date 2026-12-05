@@ -1,0 +1,13 @@
+# EDA + preprocessing (notebooks 01 and 02)
+numpy
+pandas
+opencv-python-headless
+matplotlib
+scipy
+jupyter
+# training (Colab/Kaggle already have torch)
+torch
+segmentation-models-pytorch
+# model export + verification
+onnx
+onnxruntime
