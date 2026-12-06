@@ -95,7 +95,8 @@ pupil). We also report **Dice per subject** (test has only 4 people, so the mean
 **equivalent-diameter error** in pixels (diameter of a circle with the mask's area).
 
 ### Real phone video check
-Phone video has no ground-truth masks, so this is a qualitative sanity check, not a benchmark. One team
+Phone video has no ground-truth masks, so this is a qualitative sanity check, not a benchmark. The clips were used
+only to test the trained model, never to train or label it, in line with the lecturer's public-data-only rule. One team
 member recorded two clips of their own eyes with a phone front camera: (A) normal room light, looking at the
 lens, 19 s; (B) a dark room, then a desk lamp switched on, 21 s. The clips were copied from the phone to the
 training computer, and the copy arrived compressed (478×850 px, ~25 fps, iris only ~42 px wide), as is typical
@@ -219,9 +220,12 @@ Figures `phone_test/phone_examples`, `phone_test/phone_diameter_over_time`, `pho
   video, so scores here are optimistic for white-light phone cameras, and it has no light-flash stimulus, so it
   validates pupil *segmentation* only, not the pupillary light reflex timing. The phone check is one person, one
   trial, compressed video and no ground truth.
-- **Next step.** Record full-resolution, flash-lit clips of several team members. If a human can see the pupil in
-  them, label ~100 frames and fine-tune, holding one person out for testing. If not, a standard phone camera is not
-  enough for dark irises without a flash or infrared light, and the app's claims must say so.
+- **Future work.** The lecturer approved public datasets only, so this project does not collect or label its own
+  data. A follow-up project, with the lecturer's or an ethics board's approval and the participants' consent, could
+  record full-resolution, flash-lit phone clips of several people. If a human can see the pupil in them, labelling
+  some frames and fine-tuning (holding one person out for testing) is the most direct way to close the
+  infrared-to-phone gap. If not, a standard phone camera is not enough for dark irises without a flash or infrared
+  light, and the app's claims must say so.
 
 ## References (IEEE)
 [17] and [19] were added from memory and must be checked against the originals before submission.
