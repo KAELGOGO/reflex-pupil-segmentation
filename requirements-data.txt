@@ -10,4 +10,5 @@ torch
 segmentation-models-pytorch
 # model export + verification
 onnx
+onnxscript  # needed by torch.onnx.export in recent PyTorch
 onnxruntime

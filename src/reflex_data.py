@@ -31,7 +31,7 @@ import pandas as pd
 # ---------------------------------------------------------------------------
 # Constants
 # ---------------------------------------------------------------------------
-ZENODO_URL = "https://zenodo.org/api/records/4488164/files/NN_human_mouse_eyes.zip/content"
+ZENODO_URL = "https://zenodo.org/records/4488164/files/NN_human_mouse_eyes.zip?download=1"
 ZIP_NAME = "NN_human_mouse_eyes.zip"
 ZIP_MD5 = "ea9c8f53a285c08c9789d97280ad39ec"
 DATASET_DIR = "NN_human_mouse_eyes"
